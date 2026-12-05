@@ -4,6 +4,18 @@ Cap Mentor est un espace de formation et d’accompagnement des enseignants pour
 
 L’interface utilise React et Inertia. Le serveur Laravel gère les comptes, le parcours, les contenus privés et la progression. Un moteur Python facultatif prend en charge les fonctions conversationnelles et la voix de synthèse.
 
+## Architecture et démonstration
+
+![Architecture de Cap Mentor et liaisons entre les composants](docs/media/architecture-cap-mentor.png)
+
+[Ouvrir l’image en haute résolution](docs/media/architecture-cap-mentor.png)
+
+[![Aperçu de la démonstration](docs/media/apercu-demonstration.png)](https://github.com/kpauguste9-del/cap-mentor-validation/raw/refs/heads/main/docs/media/demonstration-cap-mentor.webm)
+
+[Lire ou télécharger la vidéo de démonstration](https://github.com/kpauguste9-del/cap-mentor-validation/raw/refs/heads/main/docs/media/demonstration-cap-mentor.webm). Après clonage, ouvrez `docs/media/demonstration.html` pour la lire avec les contrôles du navigateur.
+
+La vidéo reprend la capture du 3 décembre 2026, avec données fictives et sans commentaire audio. Elle présente le tableau de bord, le Mentor EEF extractif, les formations, l’atelier et la simulation. La simulation de groupe ajoutée ensuite est décrite dans le schéma et dans le guide dédié.
+
 ## Démarrer avec Docker
 
 Cette méthode utilise Docker Desktop sur Windows ou macOS, ou Docker Engine avec le plugin Compose sur Linux. Git est nécessaire pour récupérer les sources. PHP, Composer, Node.js et PostgreSQL s’exécutent dans les conteneurs.

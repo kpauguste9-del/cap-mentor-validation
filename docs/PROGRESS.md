@@ -253,3 +253,7 @@ Kit original décompressé dans banque-epreuves avec catalogue HTML, index XLSX,
 ## Ressources de première installation — 5 décembre 2026
 
 Ajout des sept PDF EEF, de 12 capsules et 15 lectures avec manifeste portable, du guide de pratiques et de la politique légère de groupe avec évaluation. Import réel sur SQLite temporaire réussi : 12 leçons et 15 lectures. Empreintes SHA-256 fournies. Le nouvel import EEF complet reste à valider après installation de MinerU sur chaque hôte. Les données personnelles de sessions, bases locales et secrets restent dans le stockage privé.
+
+## Architecture visuelle et démonstration — 5 décembre 2026
+
+Ajout au README d’une image PNG 2600 × 2100 présentant les composants et les flux principaux et de la capture WebM originale du 3 décembre. Image inspectée, lecture navigateur de la vidéo vérifiée. Vidéo historique avec données fictives et Mentor EEF extractif.

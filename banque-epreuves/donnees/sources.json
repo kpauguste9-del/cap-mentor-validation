@@ -1,0 +1,272 @@
+[
+  {
+    "source": "PDFMath",
+    "url": "https://www.pdfmath.com/",
+    "nature": "Banque associative/éditoriale de documents",
+    "integration": "Pages de filières indexées : devoirs, DS, examens et olympiades",
+    "fiabilite": "Source secondaire ; statut et correction à vérifier document par document",
+    "date_verification": "2026-11-08",
+    "notes": "Les intitulés 'officiel' ne sont jamais déduits du seul hébergement sur le site."
+  },
+  {
+    "source": "PDFMath — Tronc commun Tronc commun scientifique",
+    "url": "https://www.pdfmath.com/filiere/Tronc%20commun%20scientifique/",
+    "nature": "Page filière",
+    "integration": "63 liens d’évaluation indexés",
+    "fiabilite": "Page accessible lors de la collecte",
+    "date_verification": "2026-11-08",
+    "notes": "Métadonnées principalement inférées des intitulés et rubriques."
+  },
+  {
+    "source": "PDFMath — Tronc commun Tronc commun littéraire",
+    "url": "https://www.pdfmath.com/filiere/Tronc%20commun%20litteraire/",
+    "nature": "Page filière",
+    "integration": "8 liens d’évaluation indexés",
+    "fiabilite": "Page accessible lors de la collecte",
+    "date_verification": "2026-11-08",
+    "notes": "Métadonnées principalement inférées des intitulés et rubriques."
+  },
+  {
+    "source": "PDFMath — 1ère Bac Sciences mathématiques",
+    "url": "https://www.pdfmath.com/filiere/1_ere_bac_sciences_mathematiques/",
+    "nature": "Page filière",
+    "integration": "32 liens d’évaluation indexés",
+    "fiabilite": "Page accessible lors de la collecte",
+    "date_verification": "2026-11-08",
+    "notes": "Métadonnées principalement inférées des intitulés et rubriques."
+  },
+  {
+    "source": "PDFMath — 1ère Bac Sciences expérimentales",
+    "url": "https://www.pdfmath.com/filiere/1_ere_bac_sciences_experimentales/",
+    "nature": "Page filière",
+    "integration": "45 liens d’évaluation indexés",
+    "fiabilite": "Page accessible lors de la collecte",
+    "date_verification": "2026-11-08",
+    "notes": "Métadonnées principalement inférées des intitulés et rubriques."
+  },
+  {
+    "source": "PDFMath — 1ère Bac Sciences économiques et gestion",
+    "url": "https://www.pdfmath.com/filiere/1_ere_bac_sciences_sciences_economiques-et-Gestion/",
+    "nature": "Page filière",
+    "integration": "0 liens d’évaluation indexés",
+    "fiabilite": "Page accessible lors de la collecte",
+    "date_verification": "2026-11-08",
+    "notes": "Métadonnées principalement inférées des intitulés et rubriques."
+  },
+  {
+    "source": "PDFMath — 1ère Bac Lettres et sciences humaines",
+    "url": "https://www.pdfmath.com/filiere/1_ere_bac_lettres_et_sciences_humaines/",
+    "nature": "Page filière",
+    "integration": "16 liens d’évaluation indexés",
+    "fiabilite": "Page accessible lors de la collecte",
+    "date_verification": "2026-11-08",
+    "notes": "Métadonnées principalement inférées des intitulés et rubriques."
+  },
+  {
+    "source": "PDFMath — 2ème Bac Sciences mathématiques",
+    "url": "https://www.pdfmath.com/filiere/2%20eme%20annee%20bac%20sciences%20mathematiques/",
+    "nature": "Page filière",
+    "integration": "71 liens d’évaluation indexés",
+    "fiabilite": "Page accessible lors de la collecte",
+    "date_verification": "2026-11-08",
+    "notes": "Métadonnées principalement inférées des intitulés et rubriques."
+  },
+  {
+    "source": "PDFMath — 2ème Bac Sciences expérimentales",
+    "url": "https://www.pdfmath.com/filiere/2%20eme%20annee%20bac%20sciences%20experimentales/",
+    "nature": "Page filière",
+    "integration": "114 liens d’évaluation indexés",
+    "fiabilite": "Page accessible lors de la collecte",
+    "date_verification": "2026-11-08",
+    "notes": "Métadonnées principalement inférées des intitulés et rubriques."
+  },
+  {
+    "source": "PDFMath — 2ème Bac Sciences économiques et gestion",
+    "url": "https://www.pdfmath.com/filiere/2%20eme%20annee%20bac%20sciences%20sciences%20economiques/",
+    "nature": "Page filière",
+    "integration": "16 liens d’évaluation indexés",
+    "fiabilite": "Page accessible lors de la collecte",
+    "date_verification": "2026-11-08",
+    "notes": "Métadonnées principalement inférées des intitulés et rubriques."
+  },
+  {
+    "source": "PDFMath — 2ème Bac Lettres et sciences humaines",
+    "url": "https://www.pdfmath.com/filiere/2%20eme%20annee_lettres%20et%20sciences%20humaines/",
+    "nature": "Page filière",
+    "integration": "6 liens d’évaluation indexés",
+    "fiabilite": "Page accessible lors de la collecte",
+    "date_verification": "2026-11-08",
+    "notes": "Métadonnées principalement inférées des intitulés et rubriques."
+  },
+  {
+    "source": "Maths à Bouskoura — Louis Massignon",
+    "url": "https://sites.google.com/a/mlfmonde.org/maths-a-bouskoura/les-sites-internet-a-consulter",
+    "nature": "Site disciplinaire d’établissement",
+    "integration": "Référence utilisée pour authentifier le lien vers l’archive enseignante",
+    "fiabilite": "Source d’établissement ; ancien site Google Sites",
+    "date_verification": "2026-11-08",
+    "notes": "Le site renvoie explicitement vers les cours et anciens devoirs de Gwendal Haudebourg."
+  },
+  {
+    "source": "Gwendal Haudebourg — Devoirs secondes",
+    "url": "https://gwendalhaudebourg.fr/devoirs-secondes/",
+    "nature": "Archive publique d’un enseignant",
+    "integration": "Devoirs flash et DS de seconde indexés",
+    "fiabilite": "Archive identifiée ; vérifier les en-têtes des PDF avant attribution définitive",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "AEFE — Lycée français international Louis-Massignon",
+    "url": "https://aefe.gouv.fr/fr/etablissements/lycee-francais-international-louis-massignon",
+    "nature": "Annuaire officiel de l’enseignement français à l’étranger",
+    "integration": "Référence institutionnelle",
+    "fiabilite": "Source officielle AEFE",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "MonBac — Sciences mathématiques A et B",
+    "url": "https://monbac.ma/sciences-mathematiques/mathematiques",
+    "nature": "Banque privée d’annales",
+    "integration": "Sessions nationales indexées",
+    "fiabilite": "Source secondaire ; les sujets sont présentés comme officiels par le site",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "MonBac — Sciences physiques (PC)",
+    "url": "https://monbac.ma/sciences-physiques/mathematiques",
+    "nature": "Banque privée d’annales",
+    "integration": "Sessions nationales indexées",
+    "fiabilite": "Source secondaire ; les sujets sont présentés comme officiels par le site",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "FayssalMaths — Devoirs TCS",
+    "url": "https://www.fayssalmaths.com/tronc-commun-sciences/devoirs-corrig%C3%A9s-tronc-commun-sciences/",
+    "nature": "Site public d’un enseignant",
+    "integration": "PDF de devoirs TCS indexés",
+    "fiabilite": "Documents/modèles d’enseignant ; officialité non présumée",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "FayssalMaths — Nationaux 2 Bac expérimentales",
+    "url": "https://www.fayssalmaths.com/2-bac-sciences-exp%C3%A9rimentales/examens-nationaux-corrig%C3%A9s-math%C3%A9matiques-2bac-sciences-exp%C3%A9rimentales/",
+    "nature": "Site public d’un enseignant",
+    "integration": "Recueils thématiques, sessions nationales et examens blancs indexés",
+    "fiabilite": "Source secondaire ; sujets officiels et propositions de corrigés à distinguer",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "Prof El Hamdaoui — Régionaux 1 Bac",
+    "url": "https://profelhamdaoui.com/examens-regionaux-mathematiques-1bac/",
+    "nature": "Site public d’un enseignant",
+    "integration": "Sujets régionaux Lettres indexés",
+    "fiabilite": "Source secondaire ; couverture partielle des régions et sessions",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "EDC Maroc",
+    "url": "https://edcmaroc.com/examens?matiere=1",
+    "nature": "Plateforme éducative",
+    "integration": "Évaluations de mathématiques indexées",
+    "fiabilite": "Documents/modèles et annales ; statut à vérifier",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "Ministère de l’Éducation Nationale — Documents officiels",
+    "url": "https://www.men.gov.ma/fr/documents-officiels",
+    "nature": "Référentiels et documents institutionnels",
+    "integration": "Référence à consulter avant toute utilisation",
+    "fiabilite": "Source officielle",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "Ministère — Notes administratives",
+    "url": "https://www.men.gov.ma/fr/notes",
+    "nature": "Notes sur l’organisation des examens",
+    "integration": "Référence administrative",
+    "fiabilite": "Source officielle",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "TelmidTICE",
+    "url": "https://telmidtice.men.gov.ma/",
+    "nature": "Ressources pédagogiques institutionnelles",
+    "integration": "Référence pédagogique ; accès variable selon les pages",
+    "fiabilite": "Plateforme du MEN",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "FayssalMaths — Progressions pédagogiques",
+    "url": "https://www.fayssalmaths.com/ressources-professeur-word-pdf/progression-p%C3%A9dagogique/",
+    "nature": "Exemples de progressions",
+    "integration": "Référence de travail non officielle",
+    "fiabilite": "À comparer au programme officiel en vigueur",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "Sigmaths — Documents Maroc",
+    "url": "https://www.sigmaths.net/docEtranger/documents.php?country=maroc",
+    "nature": "Documents déposés par des enseignants",
+    "integration": "Source complémentaire à explorer et dédoublonner",
+    "fiabilite": "Source secondaire, dépôts d’utilisateurs",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "Scola.ma — Nationaux maths PC 2026",
+    "url": "https://scola.ma/fr/2eme-bac/physical-science/maths/fonctions-logarithmiques/examens-nationaux",
+    "nature": "Annales et corrigés",
+    "integration": "Source complémentaire repérée",
+    "fiabilite": "Source secondaire",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "VMaths — Bac Maroc 2025 SM",
+    "url": "https://www.vmaths.fr/bac-mathematiques-maroc-2025-sujet-et-corrige/",
+    "nature": "Sujet et proposition de corrigé",
+    "integration": "Référence repérée ; liens 2024, 2025 et 2026",
+    "fiabilite": "Enseignant identifié ; corrigé présenté comme une proposition",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "TroncCommun.com — Mathématiques",
+    "url": "https://tronccommun.com/matiere/mathematiques/",
+    "nature": "Devoirs et corrigés",
+    "integration": "Source complémentaire à dédoublonner",
+    "fiabilite": "Source secondaire ; ne pas présumer le caractère officiel des modèles",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "X Riadiat — Devoirs TCS",
+    "url": "https://xriadiat.e-monsite.com/pages/tronc-commun-sciences/series-1et-devoirs-et-controles-et-interrogations-pour-tcs.html",
+    "nature": "Devoirs et corrections",
+    "integration": "Source complémentaire à dédoublonner",
+    "fiabilite": "Site d’enseignant",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  },
+  {
+    "source": "Maths Tutor Lycée",
+    "url": "https://lycee.mathtutor.ma/",
+    "nature": "Cours, exercices, contrôles et examens",
+    "integration": "Source complémentaire repérée",
+    "fiabilite": "Source secondaire",
+    "date_verification": "2026-11-08",
+    "notes": ""
+  }
+]

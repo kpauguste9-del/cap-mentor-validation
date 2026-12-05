@@ -245,3 +245,7 @@ Coordinateur MaskablePPO réellement entraîné sur CPU : trois graines, 50 000 
 Politique locale active : group-ppo-v1-seed-42, artefact privé group-policy-addressed/policy.json. Groupe activé après validation ; exemple distribué désactivé. Sauvegarde SQLite privée avant migration, ancien build conservé. Gemini déjà autorisé génère les répliques ; aucun nouveau fournisseur activé. Un secours local est signalé en cas d’échec de génération. Voir GROUP_RL.md et rl/group_parameters.json pour les paramètres et limites.
 
 Validations : 161 tests PHP réussis, 2 tests OCR optionnels ignorés, 1 351 assertions sur base isolée ; 32 tests Python réussis. TypeScript, lint, Pint et build réussis. Recette navigateur sur SQLite temporaire avec moteur/PPO/Gemini réels : trois tours, destinataire, reprise après erreur réseau, rechargement, bilan, aucun microphone ni erreur JS, affichage 390 px sans débordement. Captures bureau/mobile inspectées. Lecture initiale du personnage vérifiée dans le navigateur ; cette assertion précède le rechargement qui remet les compteurs JavaScript à zéro.
+
+## Publication de la banque d’épreuves — 5 décembre 2026
+
+Kit original décompressé dans banque-epreuves avec catalogue HTML, index XLSX, guide DOCX, données et scripts. Vérification des empreintes des 14 fichiers contre l’archive, lecture des JSON et comptage de 545 lignes CSV réussis. Les liens distants ne sont pas revalidés dans cette publication. Le README décrit l’ouverture locale et l’import dans la bibliothèque privée.

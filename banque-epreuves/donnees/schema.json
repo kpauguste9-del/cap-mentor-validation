@@ -1,0 +1,31 @@
+{
+  "champs": [
+    "id",
+    "titre",
+    "cursus",
+    "niveau",
+    "filiere",
+    "type_epreuve",
+    "annee",
+    "semestre",
+    "session",
+    "region",
+    "etablissement",
+    "secteur",
+    "themes",
+    "corrige",
+    "duree",
+    "langue",
+    "statut",
+    "source",
+    "url",
+    "lien_sujet",
+    "lien_corrige",
+    "source_page",
+    "date_collecte",
+    "qualite",
+    "notes"
+  ],
+  "date_collecte": "2026-11-08",
+  "avertissement": "Index initial non exhaustif. Vérifier chaque document, son année, sa filière, sa langue, son corrigé et ses droits d’utilisation."
+}

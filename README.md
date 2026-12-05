@@ -85,3 +85,9 @@ docker compose run --rm -e DB_CONNECTION=sqlite -e DB_DATABASE=:memory: app php 
 La suite Laravel utilise une base SQLite en mémoire et désactive les appels externes d’IA. Les intégrations OCR et compilation LaTeX ont leurs propres dépendances, décrites dans le [guide de tests](docs/TESTING.md).
 
 Consultez aussi [l’architecture](docs/ARCHITECTURE.md), [le plan d’implémentation](docs/IMPLEMENTATION_PLAN.md) et [les conditions de déploiement](docs/DEPLOYMENT.md).
+
+## Banque d’épreuves incluse
+
+Le dossier [banque-epreuves](banque-epreuves/LISEZ_MOI.md) contient le catalogue de 545 liens, l’index Excel, le guide Word, les données et les scripts de collecte. Après le clonage, ouvrez `banque-epreuves/Catalogue_maths_Maroc.html` dans votre navigateur pour rechercher et filtrer les ressources. Ouvrez les sujets avec les liens du catalogue, puis importez les documents choisis dans la bibliothèque de votre compte si vous souhaitez les exploiter dans l’application. Une connexion Internet est nécessaire pour accéder aux sujets distants.
+
+L’index est daté du 8 novembre 2026. Les sources, les contrôles historiques et les limites sont conservés dans le kit. Les liens distants restent à vérifier au moment de l’utilisation.

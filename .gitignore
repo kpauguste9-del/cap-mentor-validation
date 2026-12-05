@@ -58,7 +58,6 @@ storage/app/private/agent-evaluations/
 /public/vad/
 
 # Données et pièces originales de validation locale.
-/EEF/
 /output/
 /Cap-Mentor.html
 /*.pdf

@@ -64,7 +64,7 @@ Ouvrez [http://localhost:8000](http://localhost:8000) et utilisez le compte loca
 | Atelier LaTeX | L’édition est intégrée à l’application. La compilation PDF isolée requiert un hôte Linux compatible avec Bubblewrap et TeX Live. Consultez le [guide de l’atelier](docs/RAG_ATELIER.md). |
 | Administration des retours | L’import exige un compte administrateur vérifié avec authentification à deux facteurs. Consultez le [guide des retours CSV](docs/FEEDBACK_DEMO.md). |
 
-Les originaux du corpus EEF, les capsules et lectures privées, les retours des familles et les poids de modèles locaux sont à fournir séparément pour les parcours qui les utilisent. Conservez les clés, les mots de passe et la configuration propre à votre machine dans `.env`.
+Le corpus EEF, les capsules et lectures de formation et la politique légère du groupe sont inclus dans le dépôt. Conservez les clés, les mots de passe et la configuration propre à votre machine dans `.env`.
 
 ## Vérifier le projet
 
@@ -91,3 +91,11 @@ Consultez aussi [l’architecture](docs/ARCHITECTURE.md), [le plan d’implémen
 Le dossier [banque-epreuves](banque-epreuves/LISEZ_MOI.md) contient le catalogue de 545 liens, l’index Excel, le guide Word, les données et les scripts de collecte. Après le clonage, ouvrez `banque-epreuves/Catalogue_maths_Maroc.html` dans votre navigateur pour rechercher et filtrer les ressources. Ouvrez les sujets avec les liens du catalogue, puis importez les documents choisis dans la bibliothèque de votre compte si vous souhaitez les exploiter dans l’application. Une connexion Internet est nécessaire pour accéder aux sujets distants.
 
 L’index est daté du 8 novembre 2026. Les sources, les contrôles historiques et les limites sont conservés dans le kit. Les liens distants restent à vérifier au moment de l’utilisation.
+
+## Installer les contenus inclus
+
+Depuis la racine du projet, après les migrations, importez les capsules et lectures avec `php artisan cap:import-training resources/onboarding/training-manifest.json --publish`. Les chemins du manifeste sont relatifs à cette racine. Pour Docker, préfixez la commande par `docker compose run --rm app`.
+
+Les sept PDF du dossier `EEF/` alimentent le RAG commun avec `php artisan cap:import-eef`. Cette extraction nécessite pdftotext et MinerU pour le PDF scanné. Suivez les instructions de `services/mineru/` et du guide de configuration avant cet import. Activez ensuite `CAP_EEF_ENABLED=true` dans votre configuration locale.
+
+Le guide de pratiques de classe est fourni dans `resources/onboarding/guide-pratiques-classe.pdf`. La politique de groupe et son évaluation synthétique figurent dans `resources/onboarding/group-policy/`. Pour les utiliser après configuration du moteur, réglez `CAP_MENTOR_GROUP_POLICY_PATH` sur le chemin absolu du fichier `policy.json` de votre installation. Les fichiers inclus disposent d’empreintes SHA-256 dans `resources/onboarding/checksums.json`.

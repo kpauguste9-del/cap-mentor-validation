@@ -99,3 +99,22 @@ Depuis la racine du projet, après les migrations, importez les capsules et lect
 Les sept PDF du dossier `EEF/` alimentent le RAG commun avec `php artisan cap:import-eef`. Cette extraction nécessite pdftotext et MinerU pour le PDF scanné. Suivez les instructions de `services/mineru/` et du guide de configuration avant cet import. Activez ensuite `CAP_EEF_ENABLED=true` dans votre configuration locale.
 
 Le guide de pratiques de classe est fourni dans `resources/onboarding/guide-pratiques-classe.pdf`. La politique de groupe et son évaluation synthétique figurent dans `resources/onboarding/group-policy/`. Pour les utiliser après configuration du moteur, réglez `CAP_MENTOR_GROUP_POLICY_PATH` sur le chemin absolu du fichier `policy.json` de votre installation. Les fichiers inclus disposent d’empreintes SHA-256 dans `resources/onboarding/checksums.json`.
+
+## Installer MinerU pour l’extraction documentaire
+
+Le dépôt inclut l’intégration Laravel, les scripts et la liste des dépendances de MinerU. L’environnement Python et les modèles sont à installer sur chaque nouvelle machine. Une connexion Internet est nécessaire pour télécharger les dépendances et les modèles.
+
+Sur Linux, ou dans WSL sous Windows, installez Python avec le module venv, pip et Poppler (commande `pdftotext`), puis exécutez depuis la racine du projet les commandes suivantes.
+
+```sh
+python3 -m venv services/mineru/.venv
+services/mineru/.venv/bin/python -m pip install --upgrade pip
+services/mineru/.venv/bin/python -m pip install -r services/mineru/requirements.txt
+services/mineru/.venv/bin/python services/mineru/prepare.py
+```
+
+Dans votre `.env`, renseignez `CAP_MINERU_BINARY` avec le chemin absolu vers `services/mineru/.venv/bin/mineru-kit`, `CAP_MINERU_HOME` avec le chemin absolu vers `storage/app/private/mineru`, puis `CAP_MINERU_CLI=kit` et `CAP_MINERU_TIER=basic`. Exécutez `php artisan config:clear` avant `php artisan cap:import-eef`. Les scripts de préparation fournis utilisent les chemins Unix. L’installation native macOS et l’exécution de MinerU dans le conteneur Docker du projet restent à qualifier. Le conteneur PHP fourni nécessite une installation complémentaire de Python, Poppler, MinerU et ses modèles pour effectuer l’OCR.
+
+La bibliothèque accepte actuellement un fichier déposé ou du texte. Pour exploiter une épreuve distante, ouvrez son lien, téléchargez le document puis déposez-le dans la bibliothèque. L’import automatique et l’extraction directement depuis une URL restent à implémenter.
+
+La validation de cette publication a couvert l’import des capsules et lectures. Les deux tests OCR réels ont été ignorés dans la suite Laravel publiée. Une extraction MinerU complète sur une installation neuve reste à vérifier.

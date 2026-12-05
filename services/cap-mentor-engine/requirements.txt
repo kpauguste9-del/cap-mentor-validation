@@ -1,0 +1,5 @@
+-r requirements-text.txt
+piper-tts==1.8.0
+onnxruntime==1.23.2
+numpy==1.26.4
+anthropic==2.15.0

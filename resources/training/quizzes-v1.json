@@ -1,0 +1,672 @@
+{
+  "0": {
+    "title": "Le miroir",
+    "summary": "Observer les gestes d’une séance et comprendre leur fonction avant de choisir une piste.",
+    "version": 1,
+    "pass_score": 80,
+    "pedagogical_status": "à relire avant exploitation en production",
+    "questions": [
+      {
+        "id": "m0q1",
+        "prompt": "Que décrit un geste professionnel observable ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Le tempérament supposé du professeur."
+          },
+          {
+            "id": "b",
+            "text": "Une parole, un regard ou une action repérable pendant la séance."
+          },
+          {
+            "id": "c",
+            "text": "Le nombre d’années d’expérience."
+          },
+          {
+            "id": "d",
+            "text": "L’opinion générale que l’on a du cours."
+          }
+        ],
+        "correct": "b",
+        "explanation": "Le miroir porte sur des faits observables, verbaux ou non verbaux, et non sur la personnalité.",
+        "page": 1
+      },
+      {
+        "id": "m0q2",
+        "prompt": "Quel enchaînement correspond à la démarche du miroir ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Observer, analyser, essayer une piste puis observer à nouveau."
+          },
+          {
+            "id": "b",
+            "text": "Se noter, comparer sa note et changer tout le cours."
+          },
+          {
+            "id": "c",
+            "text": "Choisir une solution avant de regarder la séance."
+          },
+          {
+            "id": "d",
+            "text": "Recenser uniquement ce que les élèves ont mal fait."
+          }
+        ],
+        "correct": "a",
+        "explanation": "On part d’une observation, on l’analyse dans son contexte et on expérimente une piste concrète.",
+        "page": 1
+      },
+      {
+        "id": "m0q3",
+        "prompt": "Deux gestes silencieux ont-ils nécessairement la même fonction ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Oui, leur canal suffit pour les classer."
+          },
+          {
+            "id": "b",
+            "text": "Oui, tous les gestes non verbaux relèvent de la discipline."
+          },
+          {
+            "id": "c",
+            "text": "Non : on regarde ce que chacun cherche à produire dans la situation."
+          },
+          {
+            "id": "d",
+            "text": "Non, mais seul leur aspect visuel permet de les distinguer."
+          }
+        ],
+        "correct": "c",
+        "explanation": "La fonction dépend du but du geste. Le canal verbal ou non verbal ne suffit pas à la déterminer.",
+        "page": 2
+      },
+      {
+        "id": "m0q4",
+        "prompt": "Quel geste relève directement de l’instruction plutôt que de l’organisation du cours ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Préparer la distribution des feuilles."
+          },
+          {
+            "id": "b",
+            "text": "Organiser la circulation dans la salle."
+          },
+          {
+            "id": "c",
+            "text": "Annoncer une procédure d’installation."
+          },
+          {
+            "id": "d",
+            "text": "Demander à l’élève d’expliquer une étape de calcul."
+          }
+        ],
+        "correct": "d",
+        "explanation": "L’instruction porte sur le contenu, sa compréhension et l’aide apportée à l’élève.",
+        "page": 2
+      },
+      {
+        "id": "m0q5",
+        "prompt": "Quelle note constitue le meilleur point de départ pour analyser sa pratique ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Je manque de charisme."
+          },
+          {
+            "id": "b",
+            "text": "J’ai demandé deux fois la réponse, puis l’élève a expliqué son calcul."
+          },
+          {
+            "id": "c",
+            "text": "Ce cours était mauvais."
+          },
+          {
+            "id": "d",
+            "text": "Cet élève n’est jamais motivé."
+          }
+        ],
+        "correct": "b",
+        "explanation": "Une description située d’actions et de réactions permet une analyse sans réduire les personnes à un jugement.",
+        "page": 1
+      }
+    ]
+  },
+  "1": {
+    "title": "Poser le cadre",
+    "summary": "Préparer le temps, la relation et les routines qui rendent l’apprentissage possible.",
+    "version": 1,
+    "pass_score": 80,
+    "pedagogical_status": "à relire avant exploitation en production",
+    "questions": [
+      {
+        "id": "m1q1",
+        "prompt": "Que désigne le temps d’apprentissage dans la fiche ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Le créneau inscrit à l’emploi du temps."
+          },
+          {
+            "id": "b",
+            "text": "Toute la durée où le professeur parle."
+          },
+          {
+            "id": "c",
+            "text": "Le moment où l’élève réussit une tâche à sa portée."
+          },
+          {
+            "id": "d",
+            "text": "Le temps consacré à préparer les photocopies."
+          }
+        ],
+        "correct": "c",
+        "explanation": "La fiche distingue le temps disponible, alloué, d’engagement et d’apprentissage.",
+        "page": 1
+      },
+      {
+        "id": "m1q2",
+        "prompt": "Quel exemple illustre une intervention préventive ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Enseigner les attentes avant l’activité et préparer le matériel."
+          },
+          {
+            "id": "b",
+            "text": "Attendre une perturbation pour hausser le ton."
+          },
+          {
+            "id": "c",
+            "text": "Multiplier les rappels depuis le tableau."
+          },
+          {
+            "id": "d",
+            "text": "Renégocier toutes les règles après chaque incident."
+          }
+        ],
+        "correct": "a",
+        "explanation": "La prévention organise les conditions de la séance avant que le problème ne survienne.",
+        "page": 2
+      },
+      {
+        "id": "m1q3",
+        "prompt": "Comment associer relation positive et apprentissage ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Éviter tout échange personnel avec l’élève."
+          },
+          {
+            "id": "b",
+            "text": "Remplacer les exercices par une longue conversation."
+          },
+          {
+            "id": "c",
+            "text": "Utiliser l’ironie pour obtenir une réaction."
+          },
+          {
+            "id": "d",
+            "text": "S’intéresser à l’élève puis relier la séance à un objectif qui le concerne."
+          }
+        ],
+        "correct": "d",
+        "explanation": "La relation soutient l’apprentissage sans prendre toute sa place ; l’ironie peut abîmer la confiance.",
+        "page": 3
+      },
+      {
+        "id": "m1q4",
+        "prompt": "Pourquoi installer une routine ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Pour supprimer tout ajustement pédagogique."
+          },
+          {
+            "id": "b",
+            "text": "Pour automatiser l’organisation et libérer de l’attention pour les élèves."
+          },
+          {
+            "id": "c",
+            "text": "Pour éviter d’expliquer les procédures."
+          },
+          {
+            "id": "d",
+            "text": "Pour imposer le même exercice à chaque séance."
+          }
+        ],
+        "correct": "b",
+        "explanation": "Une routine s’enseigne explicitement et rend les situations régulières plus prévisibles.",
+        "page": 4
+      },
+      {
+        "id": "m1q5",
+        "prompt": "Quel premier geste permet de mieux comprendre les pertes de temps ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Supprimer toutes les pauses sans observer la séance."
+          },
+          {
+            "id": "b",
+            "text": "Accélérer les explications systématiquement."
+          },
+          {
+            "id": "c",
+            "text": "Noter l’heure des transitions et repérer les attentes répétées."
+          },
+          {
+            "id": "d",
+            "text": "Faire uniquement les exercices les plus faciles."
+          }
+        ],
+        "correct": "c",
+        "explanation": "La fiche propose d’observer les transitions et les questions d’organisation avant d’installer des routines adaptées.",
+        "page": 4
+      }
+    ]
+  },
+  "2": {
+    "title": "Présenter le contenu",
+    "summary": "Annoncer les objectifs, formuler des consignes et rendre l’essentiel visible.",
+    "version": 1,
+    "pass_score": 80,
+    "pedagogical_status": "à relire avant exploitation en production",
+    "questions": [
+      {
+        "id": "m2q1",
+        "prompt": "Quelle différence est importante entre une tâche et son objectif ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "L’objectif précise ce que l’élève apprend, au-delà de ce qu’il fait."
+          },
+          {
+            "id": "b",
+            "text": "Une tâche suffit toujours à rendre l’objectif évident."
+          },
+          {
+            "id": "c",
+            "text": "L’objectif correspond au nombre d’exercices distribués."
+          },
+          {
+            "id": "d",
+            "text": "L’objectif est uniquement l’ordre des activités."
+          }
+        ],
+        "correct": "a",
+        "explanation": "Remplir un tableau décrit l’activité ; comprendre une règle ou une démarche décrit l’apprentissage visé.",
+        "page": 1
+      },
+      {
+        "id": "m2q2",
+        "prompt": "Quelle consigne est la plus exploitable ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Faites la fiche, mais nous verrons les exceptions plus tard."
+          },
+          {
+            "id": "b",
+            "text": "Travaillez un peu puis on verra."
+          },
+          {
+            "id": "c",
+            "text": "Faites ce que vous pensez utile."
+          },
+          {
+            "id": "d",
+            "text": "Exercices 1 à 3 sur la fiche, dix minutes ; si vous terminez, passez au 4."
+          }
+        ],
+        "correct": "d",
+        "explanation": "Une consigne claire précise quoi faire, comment, pendant combien de temps et la suite prévue.",
+        "page": 2
+      },
+      {
+        "id": "m2q3",
+        "prompt": "Comment vérifier qu’une consigne a été comprise ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Demander seulement si tout est clair."
+          },
+          {
+            "id": "b",
+            "text": "Inviter un élève à reformuler ce qu’il va faire en premier."
+          },
+          {
+            "id": "c",
+            "text": "Répéter la même phrase plus fort."
+          },
+          {
+            "id": "d",
+            "text": "Attendre la fin de l’activité sans regarder les élèves."
+          }
+        ],
+        "correct": "b",
+        "explanation": "La reformulation rend la compréhension observable, là où une réponse oui/non apporte peu d’information.",
+        "page": 2
+      },
+      {
+        "id": "m2q4",
+        "prompt": "À quoi sert un contre-exemple ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "À montrer seulement une erreur de calcul."
+          },
+          {
+            "id": "b",
+            "text": "À remplacer l’explication de la notion."
+          },
+          {
+            "id": "c",
+            "text": "À rendre visibles les limites d’une définition."
+          },
+          {
+            "id": "d",
+            "text": "À piéger les élèves qui hésitent."
+          }
+        ],
+        "correct": "c",
+        "explanation": "Les exemples concrétisent la notion et les contre-exemples en délimitent les propriétés.",
+        "page": 3
+      },
+      {
+        "id": "m2q5",
+        "prompt": "Pourquoi rendre l’objectif explicite peut-il soutenir l’équité ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tous les élèves n’infèrent pas de la même manière l’apprentissage caché derrière la tâche."
+          },
+          {
+            "id": "b",
+            "text": "Les élèves ont tous déjà les mêmes repères."
+          },
+          {
+            "id": "c",
+            "text": "Seuls les élèves rapides ont besoin de connaître l’objectif."
+          },
+          {
+            "id": "d",
+            "text": "Cela évite d’avoir à vérifier la compréhension."
+          }
+        ],
+        "correct": "a",
+        "explanation": "Une tâche dont le but reste implicite peut laisser certains élèves travailler sans identifier ce qu’ils doivent apprendre.",
+        "page": 2
+      }
+    ]
+  },
+  "3": {
+    "title": "Rendre la pensée visible",
+    "summary": "Vérifier ce que l’élève comprend en lui faisant expliciter son raisonnement.",
+    "version": 1,
+    "pass_score": 80,
+    "pedagogical_status": "à relire avant exploitation en production",
+    "questions": [
+      {
+        "id": "m3q1",
+        "prompt": "Pourquoi « vous avez compris ? » est-il insuffisant pour vérifier un apprentissage ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cette question garantit une réponse erronée."
+          },
+          {
+            "id": "b",
+            "text": "Elle est interdite dans tout échange."
+          },
+          {
+            "id": "c",
+            "text": "Elle mesure exactement le raisonnement de chaque élève."
+          },
+          {
+            "id": "d",
+            "text": "Elle recueille surtout un avis sur la compréhension, sans rendre le raisonnement visible."
+          }
+        ],
+        "correct": "d",
+        "explanation": "L’élève peut croire avoir compris ou ne pas oser signaler une difficulté ; une question spécifique apporte une trace.",
+        "page": 1
+      },
+      {
+        "id": "m3q2",
+        "prompt": "Quelle question rend la compréhension plus observable ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tout va bien ?"
+          },
+          {
+            "id": "b",
+            "text": "Par quoi commences-tu pour résoudre cette équation, et pourquoi ?"
+          },
+          {
+            "id": "c",
+            "text": "Vous suivez ?"
+          },
+          {
+            "id": "d",
+            "text": "C’est facile, non ?"
+          }
+        ],
+        "correct": "b",
+        "explanation": "Demander une étape et sa justification oblige à expliciter une partie du raisonnement.",
+        "page": 1
+      },
+      {
+        "id": "m3q3",
+        "prompt": "Avant de poser une question de contenu, quel repère faut-il examiner ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Qui connaît déjà la réponse le plus vite."
+          },
+          {
+            "id": "b",
+            "text": "Comment éviter les hésitations des élèves."
+          },
+          {
+            "id": "c",
+            "text": "Ce qui a été mis en place pour permettre à l’élève de répondre."
+          },
+          {
+            "id": "d",
+            "text": "Le nombre de questions restant avant la sonnerie."
+          }
+        ],
+        "correct": "c",
+        "explanation": "On vérifie que l’élève dispose d’une explication ou d’un support, sauf si l’on cherche explicitement à sonder ses préacquis.",
+        "page": 2
+      },
+      {
+        "id": "m3q4",
+        "prompt": "Quelle question travaille la métacognition ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Quelles étapes as-tu suivies et qu’est-ce qui t’a fait hésiter ?"
+          },
+          {
+            "id": "b",
+            "text": "Quelle est uniquement la réponse finale ?"
+          },
+          {
+            "id": "c",
+            "text": "As-tu fini ?"
+          },
+          {
+            "id": "d",
+            "text": "As-tu bien suivi la méthode, oui ou non ?"
+          }
+        ],
+        "correct": "a",
+        "explanation": "La métacognition porte sur les stratégies et le chemin suivi, y compris lorsque la réponse finale est correcte.",
+        "page": 3
+      },
+      {
+        "id": "m3q5",
+        "prompt": "Quand est-il utile d’objectiver la compréhension ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Seulement lors du contrôle final."
+          },
+          {
+            "id": "b",
+            "text": "Uniquement après une réponse fausse."
+          },
+          {
+            "id": "c",
+            "text": "Seulement avec les élèves en difficulté."
+          },
+          {
+            "id": "d",
+            "text": "Régulièrement après un élément enseigné, pour adapter la suite."
+          }
+        ],
+        "correct": "d",
+        "explanation": "L’objectivation accompagne l’enseignement et permet d’ajuster l’activité suivante à des traces de compréhension.",
+        "page": 2
+      }
+    ]
+  },
+  "8": {
+    "title": "Se regarder dans le miroir",
+    "summary": "Observer sa pratique sans se juger et essayer un changement concret à la fois.",
+    "version": 1,
+    "pass_score": 80,
+    "pedagogical_status": "à relire avant exploitation en production",
+    "questions": [
+      {
+        "id": "m8q1",
+        "prompt": "Quelle observation évite de transformer le miroir en jugement sur soi ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Je suis nul."
+          },
+          {
+            "id": "b",
+            "text": "Sept de mes neuf questions appelaient seulement oui ou non."
+          },
+          {
+            "id": "c",
+            "text": "Je n’ai pas la personnalité adaptée."
+          },
+          {
+            "id": "d",
+            "text": "Tout est à changer."
+          }
+        ],
+        "correct": "b",
+        "explanation": "Une observation est un fait que l’on peut décrire ou compter ; elle n’est pas une étiquette sur la personne.",
+        "page": 1
+      },
+      {
+        "id": "m8q2",
+        "prompt": "Quel changement choisir après cette observation ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Refaire immédiatement toutes ses séances."
+          },
+          {
+            "id": "b",
+            "text": "Copier sans adaptation la pratique d’un autre enseignant."
+          },
+          {
+            "id": "c",
+            "text": "Essayer un seul geste concret au prochain cours."
+          },
+          {
+            "id": "d",
+            "text": "Attendre d’avoir une note globale sur sa personnalité."
+          }
+        ],
+        "correct": "c",
+        "explanation": "Une piste limitée et observable peut être essayée, puis réexaminée lors d’un nouveau regard.",
+        "page": 2
+      },
+      {
+        "id": "m8q3",
+        "prompt": "Quel rôle jouent l’intention et le contexte dans l’analyse ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ils aident à comprendre le geste avant de choisir une piste."
+          },
+          {
+            "id": "b",
+            "text": "Ils remplacent l’observation des faits."
+          },
+          {
+            "id": "c",
+            "text": "Ils prouvent automatiquement qu’un geste est efficace."
+          },
+          {
+            "id": "d",
+            "text": "Ils n’ont aucune place dans l’analyse."
+          }
+        ],
+        "correct": "a",
+        "explanation": "La fiche recommande de comparer les faits aux repères en tenant compte de la situation et de l’intention.",
+        "page": 1
+      },
+      {
+        "id": "m8q4",
+        "prompt": "Que faire après avoir essayé une piste ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Considérer le travail définitivement terminé."
+          },
+          {
+            "id": "b",
+            "text": "Changer de piste sans regarder les effets."
+          },
+          {
+            "id": "c",
+            "text": "Chercher uniquement ce qui confirme sa première idée."
+          },
+          {
+            "id": "d",
+            "text": "Observer de nouveau et comparer les faits recueillis."
+          }
+        ],
+        "correct": "d",
+        "explanation": "La démarche est cyclique : observer, analyser, développer, puis observer à nouveau.",
+        "page": 2
+      },
+      {
+        "id": "m8q5",
+        "prompt": "Quelle piste correspond à une observation de questions trop fermées ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ne plus poser de questions aux élèves."
+          },
+          {
+            "id": "b",
+            "text": "Faire reformuler un élève à une transition, puis observer ce que cela change."
+          },
+          {
+            "id": "c",
+            "text": "Demander encore plus souvent si tout est clair."
+          },
+          {
+            "id": "d",
+            "text": "Remplacer chaque question par une remarque sur sa propre valeur."
+          }
+        ],
+        "correct": "b",
+        "explanation": "La piste traduit le constat en un geste précis et prévoit un prochain regard sur la pratique.",
+        "page": 2
+      }
+    ]
+  }
+}

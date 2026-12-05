@@ -1,0 +1,76 @@
+{
+  "version": "group-v1",
+  "max_turns": 12,
+  "goals": [
+    "participation",
+    "clarte",
+    "cadre"
+  ],
+  "reactions": [
+    "ask_help",
+    "offer_answer",
+    "express_doubt",
+    "request_turn",
+    "distract"
+  ],
+  "reward": {
+    "relevance": 1.0,
+    "neglected_student": 0.3,
+    "repeat_penalty": 0.4,
+    "wait_penalty": 0.25,
+    "invalid_penalty": 1.0,
+    "episode_coverage": 0.5
+  },
+  "training": {
+    "learning_rate": 0.0003,
+    "n_steps": 256,
+    "batch_size": 64,
+    "n_epochs": 4,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "target_kl": 0.02,
+    "total_timesteps": 50000,
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "students": [
+    {
+      "id": "sami",
+      "name": "Sami",
+      "role": "Élève qui demande des étapes",
+      "voice": "sami",
+      "understanding": 0.3,
+      "engagement": 0.55,
+      "confidence": 0.35,
+      "frustration": 0.4
+    },
+    {
+      "id": "yassine",
+      "name": "Yassine",
+      "role": "Élève impatient qui répond vite",
+      "voice": "yassine",
+      "understanding": 0.65,
+      "engagement": 0.7,
+      "confidence": 0.8,
+      "frustration": 0.3
+    },
+    {
+      "id": "ines",
+      "name": "Inès",
+      "role": "Élève discrète qui hésite à participer",
+      "voice": "nadia",
+      "understanding": 0.55,
+      "engagement": 0.4,
+      "confidence": 0.25,
+      "frustration": 0.2
+    }
+  ],
+  "rules_version": "addressed-turns-v1"
+}

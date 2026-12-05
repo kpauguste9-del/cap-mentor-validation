@@ -1,0 +1,2 @@
+# Sécurité
+La protection CSRF du groupe web, la limitation des tentatives de connexion et la vérification signée des adresses sont actives. Les sessions sont persistées côté serveur. Aucun fournisseur IA ne reçoit de contenu. La qualification production doit couvrir TLS, restauration, conservation, droits des personnes, formalités CNDP et obligation de MFA pour les futurs rôles sensibles. Les liens de courriel en mode log sont confidentiels.

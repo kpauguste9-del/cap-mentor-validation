@@ -1,0 +1,87 @@
+# Cap Mentor
+
+Cap Mentor est un espace de formation et d’accompagnement des enseignants pour Cap Mission. L’application réunit un diagnostic pédagogique, des capsules et des quiz, un coach réflexif, des simulations de classe et un atelier de création de fiches LaTeX.
+
+L’interface utilise React et Inertia. Le serveur Laravel gère les comptes, le parcours, les contenus privés et la progression. Un moteur Python facultatif prend en charge les fonctions conversationnelles et la voix de synthèse.
+
+## Démarrer avec Docker
+
+Cette méthode utilise Docker Desktop sur Windows ou macOS, ou Docker Engine avec le plugin Compose sur Linux. Git est nécessaire pour récupérer les sources. PHP, Composer, Node.js et PostgreSQL s’exécutent dans les conteneurs.
+
+```sh
+git clone https://github.com/kpauguste9-del/cap-mentor-validation.git
+cd cap-mentor-validation
+```
+
+Copiez le fichier de configuration d’exemple avec la commande correspondant à votre terminal.
+
+| Terminal | Commande |
+| --- | --- |
+| macOS, Linux, WSL ou Git Bash | `cp .env.example .env` |
+| Windows PowerShell | `Copy-Item .env.example .env` |
+
+Dans le nouveau `.env`, ajoutez une valeur locale de votre choix pour `CAP_DB_PASSWORD`. Conservez `APP_URL=http://localhost:8000`. Lancez ensuite ces commandes à la racine du dépôt.
+
+```sh
+docker compose build
+docker compose run --rm app composer install --no-interaction
+docker compose run --rm app php artisan key:generate
+docker compose run --rm app php artisan migrate --seed
+docker compose run --rm app npm ci
+docker compose run --rm app npm run build
+docker compose up -d
+```
+
+Ouvrez [http://localhost:8000](http://localhost:8000). Le compte de démonstration local est **test@example.com**, avec le mot de passe **password**. Utilisez ce compte uniquement sur une installation locale. À la prochaine session, `docker compose up -d` suffit pour redémarrer. `docker compose down` arrête les conteneurs et conserve la base dans le volume PostgreSQL.
+
+## Démarrer en installation native avec SQLite
+
+Installez Git, PHP 8.5, Composer 2 et Node.js 24 (24.11 minimum). Activez les extensions PHP PDO SQLite, mbstring, DOM, XML, curl et zip. Sous Windows, les mêmes commandes PHP et npm s’exécutent dans PowerShell avec les outils dans le PATH ou dans WSL.
+
+Clonez le dépôt et copiez `.env.example` comme ci-dessus. Depuis le dossier du projet, exécutez les commandes suivantes.
+
+```sh
+composer install --no-interaction
+composer check-platform-reqs
+php artisan key:generate
+php -r "file_exists('database/database.sqlite') || touch('database/database.sqlite');"
+php artisan migrate --seed
+npm ci
+npm run build
+php artisan serve --host=127.0.0.1 --port=8000
+```
+
+Ouvrez [http://localhost:8000](http://localhost:8000) et utilisez le compte local indiqué plus haut. Les données de cette installation sont dans `database/database.sqlite`. Après la première installation, relancez uniquement le serveur pour reprendre votre session.
+
+## Explorer et configurer les fonctionnalités
+
+| Fonctionnalité | Configuration |
+| --- | --- |
+| Profil et diagnostic | Disponibles avec le compte de démonstration. Depuis le tableau de bord, ouvrez **Mon parcours** ou **Commencer mon diagnostic**. |
+| Formation et bibliothèque | Importez les médias et documents autorisés pour peupler votre installation. Le dépôt contient le code et les quiz versionnés. |
+| Inscription et récupération de mot de passe | Configurez un transport SMTP dans votre `.env`. Consultez la section sur les courriels dans le [guide de configuration](docs/CONFIGURATION.md). |
+| Mentor, coach, simulation et voix | Suivez le [guide du moteur](docs/CONFIGURATION.md) pour installer et activer les composants nécessaires. L’autorisation des fournisseurs externes est désactivée par défaut. |
+| Atelier LaTeX | L’édition est intégrée à l’application. La compilation PDF isolée requiert un hôte Linux compatible avec Bubblewrap et TeX Live. Consultez le [guide de l’atelier](docs/RAG_ATELIER.md). |
+| Administration des retours | L’import exige un compte administrateur vérifié avec authentification à deux facteurs. Consultez le [guide des retours CSV](docs/FEEDBACK_DEMO.md). |
+
+Les originaux du corpus EEF, les capsules et lectures privées, les retours des familles et les poids de modèles locaux sont à fournir séparément pour les parcours qui les utilisent. Conservez les clés, les mots de passe et la configuration propre à votre machine dans `.env`.
+
+## Vérifier le projet
+
+Après l’installation, lancez les contrôles suivants depuis la racine.
+
+```sh
+npm run types:check
+php artisan test
+```
+
+Avec Docker, indiquez explicitement la base de test pour remplacer la configuration PostgreSQL du conteneur.
+
+```sh
+docker compose run --rm app npm run types:check
+docker compose run --rm -e DB_CONNECTION=sqlite -e DB_DATABASE=:memory: app php artisan test
+```
+
+La suite Laravel utilise une base SQLite en mémoire et désactive les appels externes d’IA. Les intégrations OCR et compilation LaTeX ont leurs propres dépendances, décrites dans le [guide de tests](docs/TESTING.md).
+
+Consultez aussi [l’architecture](docs/ARCHITECTURE.md), [le plan d’implémentation](docs/IMPLEMENTATION_PLAN.md) et [les conditions de déploiement](docs/DEPLOYMENT.md).
